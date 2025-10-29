@@ -1,0 +1,16 @@
+C:\Users\Navegador\source\repos\PIMP\PIMP\bin\Debug\net9.0-windows\PIMP.exe
+C:\Users\Navegador\source\repos\PIMP\PIMP\bin\Debug\net9.0-windows\PIMP.deps.json
+C:\Users\Navegador\source\repos\PIMP\PIMP\bin\Debug\net9.0-windows\PIMP.runtimeconfig.json
+C:\Users\Navegador\source\repos\PIMP\PIMP\bin\Debug\net9.0-windows\PIMP.dll
+C:\Users\Navegador\source\repos\PIMP\PIMP\bin\Debug\net9.0-windows\PIMP.pdb
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.Form1.resources
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.csproj.GenerateResource.cache
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.AssemblyInfoInputs.cache
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.AssemblyInfo.cs
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.csproj.CoreCompileInputs.cache
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.dll
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\refint\PIMP.dll
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.pdb
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\PIMP.genruntimeconfig.cache
+C:\Users\Navegador\source\repos\PIMP\PIMP\obj\Debug\net9.0-windows\ref\PIMP.dll
