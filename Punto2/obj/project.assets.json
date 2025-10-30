@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Navegador\\source\\repos\\PIMP\\Punto2\\Punto2.csproj",
+      "projectUniqueName": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
       "projectName": "Punto2",
-      "projectPath": "C:\\Users\\Navegador\\source\\repos\\PIMP\\Punto2\\Punto2.csproj",
+      "projectPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
       "packagesPath": "C:\\Users\\Navegador\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Navegador\\source\\repos\\PIMP\\Punto2\\obj\\",
+      "outputPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

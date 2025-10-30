@@ -1,5 +1,6 @@
 using Microsoft.VisualBasic;
 using System.Text.RegularExpressions;
+using Punto2;
 
 namespace PIMP
 {
@@ -140,6 +141,14 @@ namespace PIMP
         private void button12_Click(object sender, EventArgs e)
         {
             MessageBox.Show("no pude hacerlo");
+        }
+
+        private void button13_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+
+            Form2 form = new Form2();   
+            form.ShowDialog();
         }
 
 

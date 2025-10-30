@@ -1,0 +1,17 @@
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\bin\Debug\net9.0-windows\Punto2.exe
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\bin\Debug\net9.0-windows\Punto2.deps.json
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\bin\Debug\net9.0-windows\Punto2.runtimeconfig.json
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\bin\Debug\net9.0-windows\Punto2.dll
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\bin\Debug\net9.0-windows\Punto2.pdb
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.Form2.resources
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.csproj.GenerateResource.cache
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.AssemblyInfoInputs.cache
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.AssemblyInfo.cs
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.csproj.CoreCompileInputs.cache
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.sourcelink.json
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.dll
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\refint\Punto2.dll
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.pdb
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\Punto2.genruntimeconfig.cache
+C:\Users\Navegador\Source\Repos\Clase-13-DAS---TP-REGEX\Punto2\obj\Debug\net9.0-windows\ref\Punto2.dll
