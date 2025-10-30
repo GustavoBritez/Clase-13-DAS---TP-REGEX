@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PIMP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+052518dae495c075f9bb50c8e7b8d110c40b2f47")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37ea57cda590c22d7ccdb7f55d024880a25fe122")]
 [assembly: System.Reflection.AssemblyProductAttribute("PIMP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PIMP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

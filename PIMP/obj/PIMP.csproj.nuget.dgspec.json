@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj": {}
+    "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj": {
+    "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj",
+        "projectUniqueName": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj",
         "projectName": "PIMP",
-        "projectPath": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj",
+        "projectPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\PIMP\\PIMP.csproj",
         "packagesPath": "C:\\Users\\Navegador\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\PIMP\\obj\\",
+        "outputPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\PIMP\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -34,8 +34,8 @@
           "net9.0-windows7.0": {
             "targetAlias": "net9.0-windows",
             "projectReferences": {
-              "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj": {
-                "projectPath": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj"
+              "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj": {
+                "projectPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj"
               }
             }
           }
@@ -78,14 +78,14 @@
         }
       }
     },
-    "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj": {
+    "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
+        "projectUniqueName": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
         "projectName": "Punto2",
-        "projectPath": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
+        "projectPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\Punto2.csproj",
         "packagesPath": "C:\\Users\\Navegador\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Navegador\\source\\repos\\Clase-13-DAS---TP-REGEX\\Punto2\\obj\\",
+        "outputPath": "C:\\Users\\Navegador\\Source\\Repos\\Clase-13-DAS---TP-REGEX\\Punto2\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
